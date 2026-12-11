@@ -2,7 +2,7 @@
  * Public API of the package (the semver contract). Low-level building blocks live in the `/advanced` subpath, React bindings in `/react`.
  */
 /** The version of this package (a test checks it equals `package.json`). */
-export const VERSION = '0.1.2';
+export const VERSION = '0.1.3';
 
 // Players
 export { GiftPlayer, getDefaultCache } from './player';

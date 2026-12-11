@@ -4,6 +4,8 @@
 
 Play animated gift files through one API: **SVGA** (1.x and 2.x), **GIF**, **animated and static WebP**, and **PAG**. Plain TypeScript, no framework needed, with a React wrapper and a queue for live streams.
 
+Maintained by [SVGA Gifts](https://svgagifts.com/), a marketplace for live-streaming app assets.
+
 ```sh
 npm install @svgagift/gift-player
 ```
@@ -52,6 +54,18 @@ export function Gift({ name }: { name: string }) {
 * `<GiftPlayerView>` is client-only: use it from a Client Component (the entry already carries `'use client'`). Changing `src` reloads (the load in flight is aborted), changing `replacements` updates in place, unmounting destroys the player, and React StrictMode's double mount leaves exactly one player.
 * `useGiftQueue(options)` returns `{ queue, containerRef, stats }`: attach `containerRef` to a sized element, call `queue?.add(...)` from event handlers.
 * **Server components and route handlers can import the package** (it touches no browser global at import time), e.g. for `detectFormat`, `GiftPlayerError` or types. Constructing `GiftPlayer` on the server throws `invalid-input`.
+
+## Sample gifts and browser preview
+
+Need an SVGA file to try with the player?
+
+- [Download sample SVGA files and preview them in your browser](https://svgagifts.com/svga-player)
+- [Browse animated gifts for your app](https://svgagifts.com/svga-gifts)
+- [Explore matching asset bundles](https://svgagifts.com/packages)
+
+These resources are provided by SVGA Gifts, the team behind this package.
+Gift assets have separate usage terms; the package's software licence
+does not automatically apply to downloaded artwork.
 
 ## Formats and browsers
 

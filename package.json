@@ -1,7 +1,8 @@
 {
   "name": "@svgagift/gift-player",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Play animated gift files (SVGA, GIF, WebP, PAG) through one API.",
+  "keywords": ["svga", "svga-player", "gift-player", "live-streaming", "animation", "react", "nextjs", "pag", "webp", "gif"],
   "license": "MIT",
   "author": "SvgaGift <svgagifts@gmail.com>",
   "repository": {

@@ -4,6 +4,10 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.1.3]
+
+- Documentation: README section with sample SVGA files, browser preview and catalog links; npm keywords. No API or behaviour changes.
+
 ## [0.1.2]
 
 - Metadata and packaging cleanup. Source maps removed from the published build. No API or behaviour changes.
@@ -44,7 +48,8 @@ First release.
 - A GIF or WebP that loops forever never ends: `play()` stays pending (the queue plays each gift once by default).
 - A gift still playing when `load()` is called keeps playing until the new one is ready; a gift that has ended is already gone. Between two queue items the canvas is blank for about one frame while the next gift is created.
 
-[Unreleased]: https://github.com/SvgaGifts-org/Gift-Player/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/SvgaGifts-org/Gift-Player/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/SvgaGifts-org/Gift-Player/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/SvgaGifts-org/Gift-Player/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/SvgaGifts-org/Gift-Player/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/SvgaGifts-org/Gift-Player/releases/tag/v0.1.0
